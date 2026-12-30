@@ -34,6 +34,7 @@ Then open http://localhost:8080. You can also just double-click `index.html`.
 | Logo and icon | `assets/auron.png`, `assets/favicon.png` |
 | Step pictures | `assets/steps/*.svg` |
 | Sample 3D files (Resources section) | `resources/models/`, thumbnails in `resources/thumbs/`, credits in `resources/CREDITS.md` |
+| Phone page behind the QR code in AURON's notification settings | `phone.html`, `phone.js`. AURON links to this address, so keep the file name |
 | 3D preview window | `viewer.js` (loads three.js from `assets/vendor/three/` only when someone opens a preview) |
 
 ### Add a sample 3D file

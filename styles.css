@@ -300,3 +300,10 @@ details p,details ul,details ol{margin:10px 0 14px}
 .viewer-hint{color:var(--dim);font-size:13px}
 .viewer-dl{padding:11px 18px;font-size:12.5px}
 @media (max-width:760px){.res-how{grid-template-columns:1fr;padding:20px}.viewer{padding:0}.viewer-box{height:100%;border-radius:0}}
+
+/* phone notifications */
+.phone-page [hidden]{display:none!important}
+.phone-page{padding-top:44px;max-width:620px}
+.phone-page .eyebrow{text-align:center;margin:0}
+.phone-page .sec-title{margin:6px 0 28px}
+.phone-actions{display:flex;flex-wrap:wrap;gap:12px;margin:4px 0 12px}

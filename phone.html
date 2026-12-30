@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Connect your phone · AURON</title>
+<meta name="description" content="Get a notification on your phone when AURON finishes a task.">
+<meta name="theme-color" content="#020306">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main class="single phone-page">
+  <p class="eyebrow">AURON</p>
+  <h1 class="sec-title">Connect your phone</h1>
+
+  <section class="step">
+    <div class="step-head"><span class="num">1</span><div><h2>Install ntfy</h2><p class="meta">Free, no account. Skip this if you have it.</p></div></div>
+    <p class="phone-actions">
+      <a class="btn ghost" data-for="android" href="https://play.google.com/store/apps/details?id=io.heckel.ntfy">Get it for Android</a>
+      <a class="btn ghost" data-for="iphone" href="https://apps.apple.com/us/app/ntfy/id1625396347">Get it for iPhone</a>
+    </p>
+    <p class="small-note">Open ntfy once and allow notifications, then come back to this page.</p>
+  </section>
+
+  <section class="step" id="connect" hidden>
+    <div class="step-head"><span class="num">2</span><div><h2>Connect to AURON</h2><p class="meta">This name is private to you</p></div></div>
+    <div data-for="android">
+      <p class="phone-actions"><a class="btn primary" id="open">Open in ntfy</a></p>
+      <p class="small-note">ntfy opens and connects by itself. Nothing happens? Install ntfy first, or add the name below by hand.</p>
+    </div>
+    <pre><code id="topic"></code><button type="button" class="copy-btn" id="copy">Copy</button></pre>
+    <p data-for="iphone">Tap <strong>Copy</strong>, open ntfy, tap <strong>+</strong>, paste the name and tap <strong>Subscribe</strong>.</p>
+    <p class="small-note">Then press <strong>SEND A TEST</strong> in AURON on your computer.</p>
+  </section>
+
+  <section class="step" id="missing">
+    <div class="step-head"><span class="num">2</span><div><h2>Scan the code in AURON</h2><p class="meta">Settings → Notifications</p></div></div>
+    <p>On your computer, open AURON, go to <strong>Settings → Notifications</strong> and scan the QR code there with your phone's camera.</p>
+  </section>
+</main>
+<script src="phone.js"></script>
+</body>
+</html>
