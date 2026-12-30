@@ -3,16 +3,27 @@
 A friendly, step-by-step website that shows anyone (even total beginners) how to install
 [AURON](https://github.com/shakthiyuvan01-create/AURON) on a Windows PC.
 
+> **This is the installation guide, not AURON itself.** AURON is a desktop app that runs on your Windows PC.
+> The website this repository becomes is only HTML, CSS and JavaScript. No part of the AI runs on Render or on any
+> other host, so a working website says nothing about whether the AI works.
+
 Plain static site: `index.html`, `styles.css`, `app.js` and an `assets/` folder. No framework, no build step.
+
+## Where it is published
+
+| Address | How it updates |
+| --- | --- |
+| https://auron.shakthiyuvan01.workers.dev | By itself, on every push to `main`. AURON's phone QR code opens this one |
+| https://auron-07vg.onrender.com | From Render. If it shows an older page, press **Manual Deploy** in the Render dashboard |
 
 ## Deploy to Render (one click)
 
 1. Push this repo to GitHub (branch `main`).
 2. Open https://dashboard.render.com and sign in with GitHub.
 3. Click **New → Blueprint**, pick this repository, click **Apply**.
-4. Done. The site goes live at `https://ira-install-site.onrender.com` (Render adds a suffix if the name is taken).
+4. Done. The guide goes live at the `*.onrender.com` address shown in the dashboard.
 
-Render reads `render.yaml` and redeploys every time you push to `main`.
+Render reads `render.yaml` and redeploys on a push to `main` while Auto-Deploy is on for the service.
 
 **Without the Blueprint:** New → **Static Site** → pick this repo → Build Command `echo ok`, Publish Directory `./` → Create.
 

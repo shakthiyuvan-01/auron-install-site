@@ -1,4 +1,8 @@
 # Render Blueprint: AURON install guide (plain static site, no build step).
+#
+# This hosts the INSTALLATION GUIDE only: HTML, CSS and JavaScript.
+# It does not run AURON. AURON is a desktop app that runs on the user's Windows PC,
+# so this service being live is not evidence that the AI runs in the cloud.
 services:
   - type: web
     runtime: static
