@@ -1,7 +1,7 @@
 # AURON install guide website
 
 A friendly, step-by-step website that shows anyone (even total beginners) how to install
-[AURON](https://github.com/shakthiyuvan01-create/AURON) on a Windows PC.
+[AURON](https://github.com/shakthiyuvan-01/AURON) on a Windows PC.
 
 > **This is the installation guide, not AURON itself.** AURON is a desktop app that runs on your Windows PC.
 > The website this repository becomes is only HTML, CSS and JavaScript. No part of the AI runs on Render or on any
