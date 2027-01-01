@@ -119,22 +119,22 @@
 <section class="step" id="step-2" data-step="2" data-sec="install">
   <div class="step-head"><span class="num">2</span><div><h2>Install AURON</h2><p class="meta">Pick one of the two ways</p></div></div>
   <div class="choices">
+    <div class="choice" id="quick">
+      <span class="choice-tag">Option A · Recommended</span>
+      <h3>One line in PowerShell</h3>
+      <p>Open the Start menu, type <code>PowerShell</code>, press <kbd>Enter</kbd>, paste this line and press <kbd>Enter</kbd>:</p>
+      <pre><code>irm https://raw.githubusercontent.com/shakthiyuvan-01/AURON/main/install.ps1 | iex</code></pre>
+      <p class="small-note">It downloads the newest AURON, checks the file is genuine, installs it and puts an <strong>AURON icon on your desktop</strong>. Wait for <em>AURON is installed.</em> If Smart App Control is on, it installs AURON in a way that Smart App Control allows, into <code>C:\Users\YourName\AURON</code>.</p>
+    </div>
     <div class="choice" id="exe">
-      <span class="choice-tag">Option A</span>
+      <span class="choice-tag">Option B</span>
       <h3>Download the installer</h3>
       <p>Double-click it and click <strong>Next</strong> a few times. It installs just for you (no admin password) and adds AURON to the Start menu.</p>
       <a class="btn primary" href="https://github.com/shakthiyuvan-01/AURON/releases/latest/download/AURON-Setup.exe"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M12 4v11m-5-5 5 5 5-5M5 20h14"/></svg>AURON-Setup.exe</a>
       <p class="small-note">About 1 GB, always the newest version. "Windows protected your PC"? Click <strong>More info → Run anyway</strong>.</p>
     </div>
-    <div class="choice" id="quick">
-      <span class="choice-tag">Option B · Recommended on Windows 11</span>
-      <h3>One line in PowerShell</h3>
-      <p>Open the Start menu, type <code>PowerShell</code>, press <kbd>Enter</kbd>, paste this line and press <kbd>Enter</kbd>:</p>
-      <pre><code>irm https://raw.githubusercontent.com/shakthiyuvan-01/AURON/main/Install-AURON.ps1 | iex</code></pre>
-      <p class="small-note">It downloads AURON into <code>C:\Users\YourName\AURON</code>, sets everything up, downloads the offline voice and puts an <strong>AURON icon on your desktop</strong>. Wait for <em>Setup finished!</em></p>
-    </div>
   </div>
-  <div class="callout warn"><strong>Smart App Control blocked the installer?</strong> It has no override for unsigned apps, so use <strong>Option B</strong> instead. It gets past Smart App Control.</div>
+  <div class="callout warn"><strong>Smart App Control blocked the installer?</strong> It has no override for unsigned apps, so use <strong>Option A</strong> instead. It gets past Smart App Control.</div>
   <label class="done-check"><input type="checkbox" data-done="2"> I finished this step</label>
 </section>
 
@@ -169,7 +169,7 @@
   <div class="faq">
     <details><summary><code>py</code> is not recognized / Python not found</summary><p>Python wasn't added to PATH. Run the Python 3.11 installer again, choose <strong>Modify</strong> → Next → tick <strong>Add Python to environment variables</strong>. Then close and reopen PowerShell.</p></details>
     <details id="sac"><summary>Smart App Control blocked AURON ("Part of this app has been blocked")</summary>
-      <p>Smart App Control only runs apps Microsoft already knows, and AURON isn't signed yet, so there is no <em>Run anyway</em> button. Use the one-line install (Option B in step 2): it downloads AURON without the "from the internet" mark that Smart App Control looks for.</p>
+      <p>Smart App Control only runs apps Microsoft already knows, and AURON isn't signed yet, so there is no <em>Run anyway</em> button. Use the one-line install (Option A in step 2): it notices Smart App Control and downloads AURON without the "from the internet" mark that Smart App Control looks for.</p>
       <p>Still blocked, for example <em>"An Application Control policy has blocked this file"</em>? The only fix is to turn it off: <strong>Windows Security → App &amp; browser control → Smart App Control settings → Off</strong>. On older Windows 11 versions it stays off until Windows is reset, so think it over first.</p>
     </details>
     <details><summary>"Windows protected your PC"</summary><p>Click <strong>More info</strong> → <strong>Run anyway</strong>. It appears because AURON is a new app Windows hasn't seen before.</p></details>
